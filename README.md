@@ -110,6 +110,15 @@ I enjoy contributing through code, documentation, debugging, and collaboration.
 
 ---
 
+### `$ contact --me`
+
+Want to collaborate, discuss a project, or just say hello?
+
+**Email:** [dakshkaushik251@gmail.com](mailto:dakshkaushik251@gmail.com)
+
+
+---
+
 <div align="center">
 
 **Still learning. Still experimenting. Still building.**
