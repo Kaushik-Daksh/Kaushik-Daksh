@@ -102,9 +102,9 @@ I enjoy contributing through code, documentation, debugging, and collaboration.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kaushik-Daksh&show_icons=true&theme=catppuccin_mocha&hide_border=true)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Kaushik-Daksh&show_icons=true&theme=catppuccin_mocha&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kaushik-Daksh&layout=compact&theme=catppuccin_mocha&hide_border=true)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Kaushik-Daksh&layout=compact&theme=catppuccin_mocha&hide_border=true)
 
 </div>
 
